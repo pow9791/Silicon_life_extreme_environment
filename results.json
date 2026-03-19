@@ -1,0 +1,328 @@
+{
+  "run_meta": {
+    "unix_time": 1771343328,
+    "python_executable": "/Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12",
+    "has_tblite": false,
+    "fallback_used": true,
+    "max_opt_steps": 4,
+    "fmax": 0.22,
+    "temperature_range_C": [
+      200,
+      500
+    ]
+  },
+  "candidates": [
+    {
+      "name": "thiosilicate_framework",
+      "category": "thiosilicate",
+      "formula": "Si2S4H4",
+      "notes": "Si-S dominant framework proxy with terminal hydrogens.",
+      "charge": 0,
+      "spin": 0,
+      "optimization": {
+        "attempted_methods": [
+          "ASE-LJ-fallback"
+        ],
+        "method_used": "ASE-LJ-fallback",
+        "converged": true,
+        "steps": 16,
+        "log": [
+          "xTB unavailable; used fast steric pre-optimization before PySCF properties."
+        ]
+      },
+      "files": {
+        "optimized_xyz": "/Users/yi/Documents/jupyter/vs_code/metallosilicon_extreme_output/structures/thiosilicate_framework_opt.xyz",
+        "plot_png": "/Users/yi/Documents/jupyter/vs_code/metallosilicon_extreme_output/plots/thiosilicate_framework_views.png"
+      },
+      "electronic": {
+        "energy_hartree": -2147.51238704728,
+        "energy_kj_mol": -5638292.956137926,
+        "homo_lumo_gap_eV": -0.06838830893785477,
+        "dipole_vector_debye": [
+          3.1047010112653064,
+          -0.000903221629059763,
+          -2.000611282689679
+        ],
+        "dipole_magnitude_debye": 3.693455656913505,
+        "mean_abs_charge_e": 0.14769065791082753,
+        "max_abs_charge_e": 0.37555078995984914,
+        "mulliken_charges_e": [
+          0.3629024995943304,
+          0.37555078995984914,
+          -0.07501201158748572,
+          -0.05530960400601259,
+          -0.05529329469182187,
+          -0.030294694146711265,
+          -0.18856830553697956,
+          -0.09647569557093827,
+          -0.0964576954807288,
+          -0.14104198853341754
+        ]
+      },
+      "thermo": {
+        "method": "entropy_proxy_fallback",
+        "imaginary_modes": -1,
+        "frequencies_cm_1": [],
+        "profile": [
+          {
+            "temperature_C": 200.0,
+            "gibbs_kj_mol": -5638344.775887926,
+            "enthalpy_kj_mol": -5638266.706137926,
+            "entropy_j_molK": 165.0
+          },
+          {
+            "temperature_C": 250.0,
+            "gibbs_kj_mol": -5638345.525887926,
+            "enthalpy_kj_mol": -5638259.206137926,
+            "entropy_j_molK": 165.0
+          },
+          {
+            "temperature_C": 300.0,
+            "gibbs_kj_mol": -5638346.275887926,
+            "enthalpy_kj_mol": -5638251.706137926,
+            "entropy_j_molK": 165.0
+          },
+          {
+            "temperature_C": 350.0,
+            "gibbs_kj_mol": -5638347.025887926,
+            "enthalpy_kj_mol": -5638244.206137926,
+            "entropy_j_molK": 165.0
+          },
+          {
+            "temperature_C": 400.0,
+            "gibbs_kj_mol": -5638347.775887926,
+            "enthalpy_kj_mol": -5638236.706137926,
+            "entropy_j_molK": 165.0
+          },
+          {
+            "temperature_C": 450.0,
+            "gibbs_kj_mol": -5638348.525887926,
+            "enthalpy_kj_mol": -5638229.206137926,
+            "entropy_j_molK": 165.0
+          },
+          {
+            "temperature_C": 500.0,
+            "gibbs_kj_mol": -5638349.275887926,
+            "enthalpy_kj_mol": -5638221.706137926,
+            "entropy_j_molK": 165.0
+          }
+        ],
+        "warning": "Harmonic thermochemistry failed: Krylov solver failed to converge."
+      },
+      "material_proxies": {
+        "bulk_modulus_proxy_GPa": 0.0,
+        "piezoelectric_proxy_C_per_m2": 0.008721114086078788
+      }
+    },
+    {
+      "name": "phosphosilane_network",
+      "category": "phosphosilane",
+      "formula": "Si2S2P2H6",
+      "notes": "Mixed Si-P-S network proxy with P-H and S-H terminations.",
+      "charge": 0,
+      "spin": 0,
+      "optimization": {
+        "attempted_methods": [
+          "ASE-LJ-fallback"
+        ],
+        "method_used": "ASE-LJ-fallback",
+        "converged": true,
+        "steps": 16,
+        "log": [
+          "xTB unavailable; used fast steric pre-optimization before PySCF properties."
+        ]
+      },
+      "files": {
+        "optimized_xyz": "/Users/yi/Documents/jupyter/vs_code/metallosilicon_extreme_output/structures/phosphosilane_network_opt.xyz",
+        "plot_png": "/Users/yi/Documents/jupyter/vs_code/metallosilicon_extreme_output/plots/phosphosilane_network_views.png"
+      },
+      "electronic": {
+        "energy_hartree": -2035.8950549228416,
+        "energy_kj_mol": -5345241.6930598,
+        "homo_lumo_gap_eV": -0.23484526801783376,
+        "dipole_vector_debye": [
+          -0.0006023259673408011,
+          0.0326147576342083,
+          -0.00022913734621363493
+        ],
+        "dipole_magnitude_debye": 0.03262112377022765,
+        "mean_abs_charge_e": 0.11232322370132808,
+        "max_abs_charge_e": 0.29463902963207644,
+        "mulliken_charges_e": [
+          0.2946361786316931,
+          0.29463902963207644,
+          0.042495451474648505,
+          0.042168682469670316,
+          -0.04418249116739048,
+          -0.044170112538655104,
+          -0.09475517511207832,
+          -0.09475523106822115,
+          -0.09540855010613836,
+          -0.09540774272983743,
+          -0.10261399186400921,
+          -0.10264604762151852
+        ]
+      },
+      "thermo": {
+        "method": "entropy_proxy_fallback",
+        "imaginary_modes": -1,
+        "frequencies_cm_1": [],
+        "profile": [
+          {
+            "temperature_C": 200.0,
+            "gibbs_kj_mol": -5345294.886909801,
+            "enthalpy_kj_mol": -5345210.1930598,
+            "entropy_j_molK": 179.0
+          },
+          {
+            "temperature_C": 250.0,
+            "gibbs_kj_mol": -5345294.8369098,
+            "enthalpy_kj_mol": -5345201.1930598,
+            "entropy_j_molK": 179.0
+          },
+          {
+            "temperature_C": 300.0,
+            "gibbs_kj_mol": -5345294.7869098,
+            "enthalpy_kj_mol": -5345192.1930598,
+            "entropy_j_molK": 179.0
+          },
+          {
+            "temperature_C": 350.0,
+            "gibbs_kj_mol": -5345294.7369098,
+            "enthalpy_kj_mol": -5345183.1930598,
+            "entropy_j_molK": 179.0
+          },
+          {
+            "temperature_C": 400.0,
+            "gibbs_kj_mol": -5345294.6869098,
+            "enthalpy_kj_mol": -5345174.1930598,
+            "entropy_j_molK": 179.0
+          },
+          {
+            "temperature_C": 450.0,
+            "gibbs_kj_mol": -5345294.636909801,
+            "enthalpy_kj_mol": -5345165.1930598,
+            "entropy_j_molK": 179.0
+          },
+          {
+            "temperature_C": 500.0,
+            "gibbs_kj_mol": -5345294.5869098,
+            "enthalpy_kj_mol": -5345156.1930598,
+            "entropy_j_molK": 179.0
+          }
+        ],
+        "warning": "Harmonic thermochemistry failed: can't multiply sequence by non-int of type 'float'"
+      },
+      "material_proxies": {
+        "bulk_modulus_proxy_GPa": 0.0,
+        "piezoelectric_proxy_C_per_m2": 3.9492374123100014e-05
+      }
+    },
+    {
+      "name": "si_s_p_metal_cluster",
+      "category": "metal_cluster",
+      "formula": "AlSi2S2PH8",
+      "notes": "Al-centered Si-S-P cluster as metallosilicon motif.",
+      "charge": 0,
+      "spin": 0,
+      "optimization": {
+        "attempted_methods": [
+          "ASE-LJ-fallback"
+        ],
+        "method_used": "ASE-LJ-fallback",
+        "converged": true,
+        "steps": 13,
+        "log": [
+          "xTB unavailable; used fast steric pre-optimization before PySCF properties."
+        ]
+      },
+      "files": {
+        "optimized_xyz": "/Users/yi/Documents/jupyter/vs_code/metallosilicon_extreme_output/structures/si_s_p_metal_cluster_opt.xyz",
+        "plot_png": "/Users/yi/Documents/jupyter/vs_code/metallosilicon_extreme_output/plots/si_s_p_metal_cluster_views.png"
+      },
+      "electronic": {
+        "energy_hartree": -1939.0643072864916,
+        "energy_kj_mol": -5091012.601936247,
+        "homo_lumo_gap_eV": -0.06158729567835262,
+        "dipole_vector_debye": [
+          -0.15055147775942251,
+          -0.24380013320151006,
+          -4.350872732091089
+        ],
+        "dipole_magnitude_debye": 4.360297900746966,
+        "mean_abs_charge_e": 0.13027941834013948,
+        "max_abs_charge_e": 0.4187095395788347,
+        "mulliken_charges_e": [
+          0.4187095395788347,
+          0.1842566134765633,
+          0.1869216198146617,
+          -0.09006026145345913,
+          -0.034745794541500175,
+          0.12206815551095396,
+          -0.11567820129244377,
+          -0.1214341115597053,
+          -0.11722376651237476,
+          -0.11295412070557487,
+          -0.06158073146511245,
+          -0.08855507847369237,
+          -0.08476093259815976,
+          -0.08496292977891629
+        ]
+      },
+      "thermo": {
+        "method": "entropy_proxy_fallback",
+        "imaginary_modes": -1,
+        "frequencies_cm_1": [],
+        "profile": [
+          {
+            "temperature_C": 200.0,
+            "gibbs_kj_mol": -5091067.169886247,
+            "enthalpy_kj_mol": -5090975.851936247,
+            "entropy_j_molK": 193.0
+          },
+          {
+            "temperature_C": 250.0,
+            "gibbs_kj_mol": -5091066.319886248,
+            "enthalpy_kj_mol": -5090965.351936247,
+            "entropy_j_molK": 193.0
+          },
+          {
+            "temperature_C": 300.0,
+            "gibbs_kj_mol": -5091065.469886247,
+            "enthalpy_kj_mol": -5090954.851936247,
+            "entropy_j_molK": 193.0
+          },
+          {
+            "temperature_C": 350.0,
+            "gibbs_kj_mol": -5091064.619886247,
+            "enthalpy_kj_mol": -5090944.351936247,
+            "entropy_j_molK": 193.0
+          },
+          {
+            "temperature_C": 400.0,
+            "gibbs_kj_mol": -5091063.769886247,
+            "enthalpy_kj_mol": -5090933.851936247,
+            "entropy_j_molK": 193.0
+          },
+          {
+            "temperature_C": 450.0,
+            "gibbs_kj_mol": -5091062.919886247,
+            "enthalpy_kj_mol": -5090923.351936247,
+            "entropy_j_molK": 193.0
+          },
+          {
+            "temperature_C": 500.0,
+            "gibbs_kj_mol": -5091062.069886248,
+            "enthalpy_kj_mol": -5090912.851936247,
+            "entropy_j_molK": 193.0
+          }
+        ],
+        "warning": "Harmonic thermochemistry failed: can't multiply sequence by non-int of type 'float'"
+      },
+      "material_proxies": {
+        "bulk_modulus_proxy_GPa": 28.899644278973536,
+        "piezoelectric_proxy_C_per_m2": 0.014233468473534601
+      }
+    }
+  ]
+}
